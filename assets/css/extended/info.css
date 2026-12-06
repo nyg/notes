@@ -1,0 +1,8 @@
+.md-content .info {
+    margin-bottom: var(--content-gap);
+    padding: 14px 18px;
+    border: 1px solid var(--border);
+    border-inline-start: 3px solid var(--accent);
+    border-radius: var(--radius);
+    background: var(--code-bg);
+}
