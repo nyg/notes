@@ -1,5 +1,5 @@
 ---
-date: 2026-12-06
+date: 2026-12-06T16:34:00+01:00
 title: PureDarwin on a 2016 MacBook Pro
 description: Installing PureDarwin's developer preview on the internal SSD of a MacBook Pro 15" 2016, next to macOS and Omarchy, working around its 4K sectors, and what works on it.
 tags:
@@ -9,6 +9,12 @@ tags:
 ---
 
 My MacBook Pro 15" from 2016 (`MacBookPro13,3`, with the Touch Bar, the T1 chip and a Radeon Pro 450) boots three systems: macOS Tahoe through OpenCore Legacy Patcher, Omarchy, and PureDarwin. The [Omarchy post](/omarchy-macbook-pro-2016/) covers the disk layout and the boot menus. This one is about PureDarwin. As with the rest of the setup, Claude did most of the work over SSH, and I sat at the Mac for the steps that needed hands.
+
+<aside class="info">
+
+**[nyg/puredarwin-drivers](https://github.com/nyg/puredarwin-drivers)**: the out-of-tree drivers and patches that make PureDarwin usable on this MacBook Pro, for the built-in keyboard and trackpad, the keyboard backlight, wired Ethernet through an AX88179A adapter, and a readable desktop on the Retina display. A Nix flake builds PureDarwin's kernel collection with them included. Getting amdgpu running on the Radeon Pro 450 is in [an open pull request](https://github.com/nyg/puredarwin-drivers/pull/4).
+
+</aside>
 
 ## What PureDarwin is
 
