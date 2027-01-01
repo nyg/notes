@@ -11,8 +11,8 @@
     "lint": "eslint ."
   },
   "devDependencies": {
-    "@nyg/eslint-config": "github:nyg/eslint-config#v1.0.1",
-    "eslint": "10.16.0",
-    "wrangler": "4.169.0"
+    "@nyg/eslint-config": "github:nyg/eslint-config#v1.1.0",
+    "eslint": "10.17.0",
+    "wrangler": "4.177.0"
   }
 }
